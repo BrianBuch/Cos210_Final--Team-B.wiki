@@ -1,3 +1,3 @@
 **Information Hub**
 
-      Basic Java Buffered Image Info: [a link](https://github.com/user/repo/blob/branch/other_file.md)
+      Basic Java Buffered Image Info:[a link](https://github.com/user/repo/blob/branch/other_file.md)
